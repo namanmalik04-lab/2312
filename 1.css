@@ -1,0 +1,68 @@
+body {
+    text-align: center;
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+    background-image: url('./vestrahorn-mountains-stokksnes-iceland.jpg');
+    background-size: center;
+    background-position: center;    
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color:whitesmoke
+}
+.g-blue   { color: #4285F4; }
+.g-red    { color: #EA4335; }
+.g-yellow { color: #FBBC05; }
+.g-green  { color: #34A853; }
+
+.login-container {
+    border: 0pxsolid #333;
+    border-radius: 10px;
+    background: #fff;
+    width: 300px;
+    margin: 80px auto;
+    padding: 30px 20px;
+    box-shadow: 0 0 10px #ccc;
+    opacity: 0.95;
+    background-image: url(./bright-evening-sky.jpg);
+    background-size: cover;
+    background-position: center;
+    transition: box-shadow 0.3s;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4285F4;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+    button:hover {
+    background: #4285F4;
+    color: #fff;
+    box-shadow: 0 0 20px #4285F4, 0 0 40px #4285F4;
+    transform: translateY(-3px) scale(1.07); 
+    }
